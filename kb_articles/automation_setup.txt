@@ -1,0 +1,3 @@
+To configure automations in Hiver, go to the Automations tab in Settings. 
+Click 'Create New Automation' and define your trigger conditions, such as subject keywords or assignee.
+Save the rule and ensure it's enabled.

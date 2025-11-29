@@ -1,0 +1,3 @@
+If CSAT is not appearing, check whether the CSAT survey is enabled for your shared mailbox.
+Go to Settings → CSAT → Enable surveys. 
+If it's still missing, verify your user permissions.

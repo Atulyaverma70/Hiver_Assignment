@@ -1,0 +1,2 @@
+Workflow rules help automate repetitive email tasks.
+They can auto-assign emails, tag them, or change status based on triggers.
