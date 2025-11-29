@@ -3,6 +3,8 @@
 # Author: Atulya Verma
 # ------------------------------------------------------------
 
+**File:** `part_c_mini_rag.py`
+
 # Approach:
 1. Loaded 3 KB articles from /kb_articles (automation_setup, csat_issue, workflow_rules).
 2. Generated embeddings with SentenceTransformer (all-MiniLM-L6-v2).
