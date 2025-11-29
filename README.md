@@ -1,8 +1,8 @@
-# ------------------------------------------------------------
+# -----------------------------------------------------
 # Hiver Assignment  
 **Author:** *Atulya Verma*    
-## **Part A — Email Tagging Mini-System**
-# ------------------------------------------------------------
+**Part A — Email Tagging Mini-System**
+# -----------------------------------------------------
 
 **File:** `email_tagger.py`
 
@@ -34,9 +34,9 @@ python email_tagger.py predict --models models   --customer CUST_A   --subject "
 3. Continuous retraining with feedback data from customer tickets.  
 
 
-# ------------------------------------------------------------
+# -----------------------------------------------------
 # Part B – Sentiment Analysis Prompt Evaluation
-# ------------------------------------------------------------
+# -----------------------------------------------------
 
 **File:** `part_b_sentiment_eval.py`
 
@@ -71,9 +71,9 @@ V2: {"sentiment": "negative", "confidence": 0.9, "reasoning": "negative sentimen
 4. Re-tested for consistency.
 
 
-# ------------------------------------------------------------
+# -----------------------------------------------------
 # Hiver Assignment Part C – Mini-RAG for Knowledge Base Answering
-# ------------------------------------------------------------
+# -----------------------------------------------------
 
 **File:** `part_c_mini_rag.py`
 
@@ -88,7 +88,6 @@ Q1: "How do I configure automations in Hiver?"
 Q2: "Why is CSAT not appearing?"
 
 # Sample Output:
-
 ## === QUERY 1 ===
 ### Retrieved Articles:
 - automation_setup.txt (similarity: 0.809)
